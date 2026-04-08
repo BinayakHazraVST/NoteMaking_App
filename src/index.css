@@ -1,0 +1,122 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family:
+    "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  background-color: black;
+  color: white;
+}
+
+h1 {
+  padding: 0% 2%;
+  font-size: 3rem;
+}
+
+.noteApp {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 2% 4%;
+}
+
+.addNoteForm {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  padding: 2%;
+  gap: 0.7rem;
+}
+
+.noteHeading {
+  height: 5rem;
+  width: 60rem;
+  padding: 10px;
+}
+
+.noteDescription {
+  height: 12rem;
+  width: 80rem;
+  padding: 1%;
+}
+
+.noteDescription,
+.noteHeading {
+  font-size: 1.6rem;
+  outline: none;
+}
+
+#add-btn {
+  font-size: 1.2rem;
+  padding: 0.5%;
+  border-radius: 10px;
+  border: 1px solid white;
+  background-color: rgb(68, 67, 67);
+  color: white;
+  width: 10rem;
+  cursor: pointer;
+}
+
+#add-btn:active {
+  border-color: black;
+  color: black;
+  background-color: black;
+}
+
+.notesDisplayBox{
+  color:black;
+  flex-wrap: wrap;
+  display: flex;
+  justify-content: baseline;
+  align-items: center;
+  gap:10px;
+  padding:20px;
+}
+
+.recentNotes{
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+  min-height:240px;
+  min-width:200px;
+  gap:10px;
+  background-color: white;
+  padding:5px;
+  border-radius: 10px;
+}
+
+#del-btn{
+  color:white;
+  background-color: rgb(239, 61, 61);
+  font-weight: bold;
+  font-size:20px;
+  width:80%;
+  border:1px solid rgb(239, 61, 61);
+  border-radius:10px;
+  cursor: pointer;
+}
+
+h2,.noteContent{
+  width:100%;
+  overflow-wrap: break-word;
+}
+
+.noteContent{
+  text-align: center;
+}
+
+#del-btn:active{
+  border-color: white;
+  color: white;
+  background-color: white;
+}
+
